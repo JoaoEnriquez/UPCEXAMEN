@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conecta Empleo — Propuesta UX/UI (EB1)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Encabezado y navegación entre los 3 segmentos (Color Secundario 30%) -->
+  <header class="topbar">
+    <div class="brand">
+      <h1>Conecta Empleo</h1>
+      <span class="subtitle">Plataforma centrada en el desarrollo profesional</span>
+    </div>
+    <nav class="segment-nav" aria-label="Navegación por segmento objetivo">
+      <button class="nav-btn active" data-target="seg1">1. Estudiantes / Egresados</button>
+      <button class="nav-btn" data-target="seg2">2. Profesionales</button>
+      <button class="nav-btn" data-target="seg3">3. Cambio de Sector</button>
+    </nav>
+  </header>
+
+  <!-- Contenedor principal (Color Dominante 60%) -->
+  <main class="container">
+
+    <!-- ================= INTERFAZ 1: ESTUDIANTES Y RECIÉN EGRESADOS ================= -->
+    <section id="seg1" class="screen active">
+      <div class="screen-header">
+        <h2>Vista Segmento 1: Estudiantes y Recién Egresados</h2>
+        <p>Enfoque: cierre de brechas formativas, comprensión de requisitos y control de fechas límite.</p>
+      </div>
+
+      <div class="grid-layout">
+        <!-- Función 1: Ruta de cierre de brechas -->
+        <article class="card">
+          <div class="card-badge">Función 1 · Desarrollo</div>
+          <h3>Ruta de Cierre de Brechas</h3>
+          <p class="muted">Rol objetivo: <strong>Analista UX Junior</strong></p>
+          <ul class="task-list">
+            <li>✅ Prototipado en Figma (Completado)</li>
+            <li>⏳ Pruebas de usabilidad con usuarios (En curso)</li>
+            <li>📌 Accesibilidad web básica WCAG (Pendiente)</li>
+          </ul>
+          <button class="btn-accent" onclick="alert('Abriendo módulo corto de Accesibilidad WCAG...')">Continuar ruta</button>
+        </article>
+
+        <!-- Función 2: Glosario contextual de requisitos -->
+        <article class="card">
+          <div class="card-badge">Función 2 · Comprensión</div>
+          <h3>Oferta con Glosario Contextual</h3>
+          <p><strong>Prácticas Preprofesionales de Diseño Digital</strong> — Modalidad Híbrida</p>
+          <p class="desc">
+            Requisitos: manejo de <button class="term-btn" data-term="wireframes">Wireframes</button> y nociones de
+            <button class="term-btn" data-term="heuristica">Evaluación Heurística</button>.
+          </p>
+          <div id="glossary-box" class="info-box">
+            Toca un término resaltado para ver su significado sin tecnicismos.
+          </div>
+        </article>
+
+        <!-- Función 3: Agenda y alertas de fechas límite -->
+        <article class="card">
+          <div class="card-badge">Función 3 · Organización</div>
+          <h3>Agenda de Fechas Límite</h3>
+          <ul class="deadline-list">
+            <li><span>Prácticas UX — TechPerú</span> <strong class="urgent">Cierra en 2 días</strong></li>
+            <li><span>Beca Certificación Frontend</span> <strong>Cierra en 6 días</strong></li>
+          </ul>
+          <button class="btn-outline" onclick="alert('Recordatorio activado 24 horas antes del cierre.')">Activar recordatorio</button>
+        </article>
+      </div>
+
+      <!-- Simulación IA / Interfaz Emergente Segmento 1 -->
+      <aside class="ai-panel">
+        <div class="ai-header">
+          <span class="ai-tag">Simulación IA · Ruta de Habilidades Sugerida</span>
+          <label class="toggle-control">
+            <input type="checkbox" id="ai-toggle-1" checked />
+            <span>Sugerencias activas</span>
+          </label>
+        </div>
+        <div id="ai-content-1">
+          <p><strong>Sugerencia IA:</strong> Completar <em>"Fundamentos de Pruebas con Usuarios"</em> aumenta tu ajuste al 85% en prácticas UX.</p>
+          <p class="ai-reason"><em>Por qué se sugiere:</em> 4 de tus 5 ofertas guardadas solicitan validación con usuarios.</p>
+          <div class="ai-controls">
+            <button class="btn-accent" id="btn-mastered-1">Marcar habilidad como ya dominada</button>
+            <button class="btn-outline" id="btn-dismiss-1">Ocultar esta recomendación</button>
+          </div>
+          <p id="ai-feedback-1" class="feedback-msg"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ================= INTERFAZ 2: PROFESIONALES CON EXPERIENCIA ================= -->
+    <section id="seg2" class="screen">
+      <div class="screen-header">
+        <h2>Vista Segmento 2: Profesionales con Experiencia</h2>
+        <p>Enfoque: verificación temprana de requisitos, comparación objetiva y trazabilidad de postulaciones.</p>
+      </div>
+
+      <div class="grid-layout">
+        <!-- Función 1: Filtro de compatibilidad -->
+        <article class="card">
+          <div class="card-badge">Función 1 · Eficiencia</div>
+          <h3>Verificación de Requisitos Clave</h3>
+          <p><strong>Product Designer Senior — FinTech</strong></p>
+          <ul class="check-list">
+            <li>✔ +3 años en productos digitales (Cumples)</li>
+            <li>✔ Inglés intermedio-avanzado (Cumples)</li>
+            <li>⚠ Certificación Scrum opcional (No excluyente)</li>
+          </ul>
+          <span class="match-pill">Compatibilidad verificada: 92%</span>
+        </article>
+
+        <!-- Función 2: Comparador lado a lado -->
+        <article class="card">
+          <div class="card-badge">Función 2 · Decisión</div>
+          <h3>Comparador de Ofertas</h3>
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Criterio</th>
+                <th>Empresa A</th>
+                <th>Empresa B</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Salario</td>
+                <td>S/ 6,500</td>
+                <td>S/ 7,200</td>
+              </tr>
+              <tr>
+                <td>Modalidad</td>
+                <td>Remoto</td>
+                <td>Híbrido (2 días)</td>
+              </tr>
+              <tr>
+                <td>Crecimiento</td>
+                <td>Línea de liderazgo</td>
+                <td>Bono por certificación</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <!-- Función 3: Panel de seguimiento -->
+        <article class="card">
+          <div class="card-badge">Función 3 · Certeza</div>
+          <h3>Estado de Postulaciones</h3>
+          <div class="status-item">
+            <strong>UX Lead — Banca Digital</strong>
+            <span class="status-ok">✔ CV recibido · Entrevista técnica agendada</span>
+          </div>
+          <div class="status-item">
+            <strong>Design Systems Specialist</strong>
+            <span class="status-wait">● En revisión por comité (Actualizado hoy)</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Simulación IA / Interfaz Emergente Segmento 2 -->
+      <aside class="ai-panel">
+        <div class="ai-header">
+          <span class="ai-tag">Simulación IA · Filtro Inteligente y Resumen Controlable</span>
+        </div>
+        <p>Ajusta tus criterios obligatorios para recalcular la compatibilidad (siempre puedes ver la ficha completa):</p>
+        <div class="ai-controls">
+          <label><input type="checkbox" class="crit-2" value="remoto" checked /> Solo remoto</label>
+          <label><input type="checkbox" class="crit-2" value="salario" checked /> Salario &gt; S/ 6,000</label>
+          <label><input type="checkbox" class="crit-2" value="liderazgo" /> Rol con equipo a cargo</label>
+          <button class="btn-accent" id="btn-recalc-2">Recalcular ajuste</button>
+          <button class="btn-outline" onclick="alert('Mostrando convocatoria completa original sin recortes.')">Ver ficha completa</button>
+        </div>
+        <p id="ai-feedback-2" class="feedback-msg">Resultado actual: 4 vacantes cumplen tus 2 criterios seleccionados.</p>
+      </aside>
+    </section>
+
+    <!-- ================= INTERFAZ 3: PERSONAS EN CAMBIO DE SECTOR ================= -->
+    <section id="seg3" class="screen">
+      <div class="screen-header">
+        <h2>Vista Segmento 3: Cambio de Sector / Reconversión Laboral</h2>
+        <p>Enfoque: habilidades transferibles, pasos guiados sin pérdida de datos y control de privacidad.</p>
+      </div>
+
+      <div class="grid-layout">
+        <!-- Función 1: Explorador de habilidades transferibles -->
+        <article class="card">
+          <div class="card-badge">Función 1 · Reconversión</div>
+          <h3>Habilidades Transferibles</h3>
+          <p class="muted">Experiencia previa: <strong>Coordinación Administrativa</strong></p>
+          <p>Sectores compatibles detectados:</p>
+          <ul class="task-list">
+            <li>🔹 <strong>Gestión de Proyectos TI (PMO Junior)</strong> — 80% afinidad</li>
+            <li>🔹 <strong>Operaciones y Experiencia de Cliente (CX)</strong> — 88% afinidad</li>
+          </ul>
+        </article>
+
+        <!-- Función 2: Postulación asistida por pasos cortos -->
+        <article class="card">
+          <div class="card-badge">Función 2 · Simplicidad</div>
+          <h3>Postulación Guiada (Paso <span id="step-num">1</span> de 2)</h3>
+          <div id="step-1">
+            <label for="skill-input">Confirma tu habilidad principal:</label>
+            <input id="skill-input" type="text" value="Gestión de equipos y cronogramas" />
+            <button class="btn-accent" id="btn-next-step">Guardar y continuar</button>
+          </div>
+          <div id="step-2" class="hidden">
+            <p class="status-ok">✔ Avance guardado automáticamente. Listo para revisar y enviar.</p>
+            <button class="btn-outline" id="btn-prev-step">Volver a editar</button>
+            <button class="btn-accent" onclick="alert('Postulación enviada con confirmación única.')">Confirmar envío</button>
+          </div>
+        </article>
+
+        <!-- Función 3: Centro de control de privacidad -->
+        <article class="card">
+          <div class="card-badge">Función 3 · Confianza</div>
+          <h3>Control de Privacidad y Documentos</h3>
+          <label class="privacy-row">
+            <input type="checkbox" checked /> Mostrar CV solo a empresas a las que postulo
+          </label>
+          <label class="privacy-row">
+            <input type="checkbox" /> Ocultar certificados académicos hasta entrevista
+          </label>
+          <p class="muted">Tus documentos nunca se comparten sin tu autorización explícita.</p>
+        </article>
+      </div>
+
+      <!-- Simulación IA / Interfaz Emergente Segmento 3 -->
+      <aside class="ai-panel">
+        <div class="ai-header">
+          <span class="ai-tag">Simulación IA · Asistente de Roles Compatibles</span>
+          <button class="btn-outline" id="btn-manual-3">Cambiar a búsqueda manual</button>
+        </div>
+        <div id="ai-content-3">
+          <p><strong>Sugerencia IA:</strong> Tu experiencia en atención al público es transferible a <em>Analista de Éxito del Cliente (Customer Success)</em>.</p>
+          <div class="ai-controls">
+            <button class="btn-accent" id="btn-accept-3">Explorar este rol</button>
+            <button class="btn-outline" id="btn-remove-3">Eliminar esta sugerencia</button>
+          </div>
+        </div>
+        <p id="ai-feedback-3" class="feedback-msg"></p>
+      </aside>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Conecta Empleo · Prototipo UX/UI — Paleta 60% Blanco Suave · 30% Azul Marino · 10% Verde Esmeralda</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
